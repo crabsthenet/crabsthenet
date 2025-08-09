@@ -210,9 +210,8 @@ metadata:
 
 test_plan:
   current_focus:
-    - "Website CRUD API endpoints"
-    - "Background monitoring system"
-    - "Dashboard statistics API"
+    - "Add/Edit website modal form"
+    - "Real-time status updates and auto-refresh"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
